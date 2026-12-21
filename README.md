@@ -29,9 +29,10 @@ Java 17, Spring Boot 4, Spring Security, JWT, MongoDB, Kafka, OpenFeign, MapStru
 
 ## Como rodar
 
-O serviço precisa do MongoDB, do Kafka e do `user` rodando. O passo a passo está no [bff-scheduler](https://github.com/Neyzim/bff-scheduler). Com eles no ar:
+O serviço precisa do MongoDB, do Kafka e do `user` rodando. O passo a passo está no [bff-scheduler](https://github.com/Neyzim/bff-scheduler). Com eles no ar, informe em `JWT_SECRET` a mesma chave usada no `user`:
 
 ```bash
+export JWT_SECRET=sua-chave
 ./gradlew bootRun
 ```
 
